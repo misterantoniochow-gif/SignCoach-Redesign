@@ -1,5 +1,7 @@
 # SignCoach
 
+**[Try the live demo](https://misterantoniochow-gif.github.io/SignCoach-Redesign/)**
+
 Webcam practice for American Sign Language: the full alphabet, fingerspelled words and beginner phrases. SignCoach tracks your hand with Google's MediaPipe, checks the handshape, and tells you what to fix. Video is processed on your device and never uploaded.
 
 ## Run it locally
